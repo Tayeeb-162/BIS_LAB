@@ -6,7 +6,7 @@ import math
 # ============================================================
 # 1. PROBLEM DEFINITION: SMART ENERGY MANAGEMENT
 # ============================================================
-
+print("1WN24CS162_MOHAMMED-TAYEEB-BAIG")
 np.random.seed(42)
 
 HOURS = 24
